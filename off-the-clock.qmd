@@ -19,6 +19,10 @@ A chess app that teaches as you play. It highlights the legal moves, suggests a 
 
 A Bengali–Tamil voice translator for Android, built after my family moved to Chennai, for everyday conversations at shops and at home.
 
+## Hisab
+
+A debit-and-credit expense tracker for Android, built for my own daily use. It works offline and exports to Excel, which I can email to myself or anyone else.
+
 ## My CV as a network
 
 An interactive graph of my career, where each hub opens into its own subgraph. [Explore it](cv-network.html) or [read the post](posts/2026-11-cv-network/index.qmd).
