@@ -23,6 +23,12 @@ about:
     - icon: linkedin
       text: LinkedIn
       href: https://in.linkedin.com/in/aritrapan
+    - icon: youtube
+      text: Pan Intended on YouTube
+      href: https://www.youtube.com/@panintendeddata
+    - icon: instagram
+      text: Pan Intended on Instagram
+      href: https://www.instagram.com/panintendeddata
     - icon: building
       text: MSE profile
       href: https://mse.ac.in/faculty/aritra-pan/
@@ -52,6 +58,8 @@ I teach in the M.Sc. Data Science and MBA programmes at MSE. Before that I was A
 
 | Date | Update |
 |---|---|
+| Dec 25, 2026 | Launched **[Pan Intended on YouTube](https://www.youtube.com/@panintendeddata)**, a channel of short chalkboard videos on data and statistics. Analytics made easy. Every pun is intended. |
+| Dec 25, 2026 | Launched **[Pan Intended on Instagram](https://www.instagram.com/panintendeddata)**, the companion page with reels and picture posts on the same topics. |
 | Nov 19, 2026 | New blog post: **[Two course chatbots, one semester](posts/2026-11-course-chatbots/index.qmd)** — how the course assistants for Statistics with R and Introduction to Artificial Intelligence came together. |
 | Nov 16, 2026 | New blog post: **[My CV is a graph now: a force-directed network you can drill into](posts/2026-11-cv-network/index.qmd)** — my CV rebuilt as an interactive network. |
 | Sep 2026 | Delivered invited online sessions on neural networks for MBA students in sustainability programmes at the **Indian Institute of Forest Management (IIFM), Bhopal**. |

@@ -1,7 +1,7 @@
 ---
 title: "Off the Clock"
 pagetitle: "Off the Clock: side projects"
-description: "Side projects by Aritra Pan: card games, a chess app, a Bengali–Tamil voice translator, an expense tracker and an interactive CV network."
+description: "Side projects by Aritra Pan: card games, a chess app, a Bengali–Tamil voice translator, an expense tracker, a camera app, a photo editor and an interactive CV network."
 image: img/cards/off-the-clock.jpg
 ---
 
@@ -22,6 +22,14 @@ A Bengali–Tamil voice translator for Android, built after my family moved to C
 ## Hisab
 
 A debit-and-credit expense tracker for Android, built for my own daily use. It works offline and exports to Excel, which I can email to myself or anyone else.
+
+## Chhobi
+
+A camera app for Android, built for my own two phones. It chooses the settings for each shot by itself, keeps a full manual mode, and saves the untouched original beside every edited copy.
+
+## Tulika
+
+A photo editor that runs on my home PC and opens from my phone. It studies each picture first and proposes its best edits, with presets and manual controls alongside.
 
 ## My CV as a network
 
