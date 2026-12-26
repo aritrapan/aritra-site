@@ -23,18 +23,18 @@ about:
     - icon: linkedin
       text: LinkedIn
       href: https://in.linkedin.com/in/aritrapan
-    - icon: youtube
-      text: Pan Intended on YouTube
-      href: https://www.youtube.com/@panintendeddata
-    - icon: instagram
-      text: Pan Intended on Instagram
-      href: https://www.instagram.com/panintendeddata
     - icon: building
       text: MSE profile
       href: https://mse.ac.in/faculty/aritra-pan/
     - icon: envelope
       text: aritra.pan@mse.ac.in
       href: mailto:aritra.pan@mse.ac.in
+    - icon: youtube
+      text: Pan Intended on YouTube
+      href: https://www.youtube.com/@panintendeddata
+    - icon: instagram
+      text: Pan Intended on Instagram
+      href: https://www.instagram.com/panintendeddata
     - icon: diagram-3
       text: Explore my profile as a network
       href: cv-network.html
